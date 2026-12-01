@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="../public/favicon.ico">
+    <title>The Pilot Christmas 2026</title>
+    <link rel="stylesheet" href="../../css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar bg-white border-bottom mb-4">
+        <div class="container">
+            <a class="navbar-brand mb-0 h1" href="../index.html">Home</a>
+        </div>
+    </nav>
+
+    <main class="container py-3" style="max-width: 960px;">
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h1 class="h3 mb-3">Merry Christmas Emily!</h1>
+                <div class="text-body-secondary">
+                    Here is a fun quiz for you to test your pilot knowledge on
+                </div>
+
+                <div>
+                    <span class="badge text-bg-primary mb-2" id="q-counter">Question 1</span>
+                    <h1 class="h4 mb-4" id="q-prompt">Loading...</h1>
+
+                    <div class="d-grid gap-3" id="options-box"></div>
+
+                    <div class="alert alert-warning mt-4 d-none" id="feedback-box" role="alert"></div>
+
+                    <div class="mt-4 d-flex justify-content-between align-items-center">
+                        <span class="text-muted small" id="score-label">Score: 0</span>
+                        <div>
+                            <button class="btn btn-primary d-none" id="prev-button" type="button">Previous Question</button>
+                            <button class="btn btn-primary d-none" id="next-button" type="button">Next</button>
+                            <button class="btn btn-primary d-none" id="reset-button" type="button">Reset Quiz</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/script.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>

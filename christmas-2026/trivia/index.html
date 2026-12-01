@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="../public/favicon.ico">
+    <title>The Trivia Queen Christmas 2026</title>
+    <link rel="stylesheet" href="../../css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar bg-white border-bottom mb-4">
+        <div class="container">
+            <a class="navbar-brand mb-0 h1" href="../index.html">Home</a>
+        </div>
+    </nav>
+
+    <main class="container py-3" style="max-width: 960px;">
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h1 class="h3 mb-3">Merry Christmas Lara!</h1>
+                <div class="text-body-secondary">
+                    Here is some christmas trivia for you! Once you answer click the card to reveal the actual answer
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <div class="d-flex align-items-center gap-2 gap-sm-3">
+                            <button id="prev-button" class="btn btn-outline-secondary rounded-circle flex-shrink-0">&lsaquo;</button>
+
+                            <div class="flashcard-viewport flex-grow-1">
+                                <div id="flashcard" class="flashcard" role="button" tabindex="0">
+                                    <div class="flashcard-face flashcard-front card shadow-sm border-0 p-4 text-center">
+                                        <span class="badge text-bg-light mb-2 align-self-center" id="card-category"></span>
+                                        <p class="fs-5 fw-semibold mb-0" id="card-question"></p>
+                                        <small class="text-muted mt-3">Click card to flip</small>
+                                    </div>
+
+                                    <div class="flashcard-face flashcard-back card shadow-sm border-0 p-4 text-center bg-light">
+                                        <span class="badge text-bg-primary mb-2 align-self-center">Answer</span>
+                                        <p class="fs-5 mb-0" id="card-answer"></p>
+                                        <small class="text-muted mt-3">Click card to see question</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button id="next-button" class="btn btn-outline-secondary rounded-circle flex-shrink-0">&rsaquo;</button>
+                        </div>
+
+                        <div class="text-center text-muted small mt-3" id="card-counter"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
